@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Прокат катамаранов, SUP-бордов и каяков на Центральной набережной Волгограда. Цены, маршруты и заявка на прогулку.">
+  <title>Волжский бриз — прокат на Центральной набережной Волгограда</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <header>
+    <button id="menu" aria-expanded="false" aria-controls="nav">☰ Меню</button>
+    <nav id="nav" aria-label="Разделы сайта">
+      <a href="#about">О нас</a>
+      <a href="#fleet">Наш флот</a>
+      <a href="#routes">Маршруты</a>
+      <a href="#safety">Безопасность</a>
+      <a href="#booking">Бронирование</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="river"></div>
+      <img src="kayak.jpg" alt="Прогулка на каяке по реке" width="148" height="148">
+      <h1>Волжский бриз</h1>
+      <p class="slogan">Покори волжские просторы</p>
+      <p>Прокат катамаранов, SUP-бордов и каяков на Центральной набережной Волгограда.</p>
+      <a class="button" href="#booking">Забронировать</a>
+    </div>
+
+    <section id="about">
+      <h2>О нас</h2>
+      <h3>Летний отдых на Волге</h3>
+      <p>На Центральной набережной можно взять катамаран для всей семьи, попробовать SUP или отправиться на прогулку на каяке.</p>
+      <div class="links">
+        <a href="mailto:ma2epoff@yandex.ru">Написать на почту</a>
+        <a href="https://vk.com/" target="_blank" rel="noreferrer">ВКонтакте</a>
+      </div>
+    </section>
+
+    <section id="fleet">
+      <h2>Наш флот</h2>
+      <h3>Выберите подходящий вариант прогулки</h3>
+      <p>Прокат на час · Инструктаж перед выходом</p>
+      <div class="cards">
+        <article>
+          <img src="catamaran.jpg" alt="Катамаран" loading="lazy">
+          <h4>Катамаран</h4>
+          <p>Для прогулки с семьёй или друзьями.</p>
+          <strong>1 000 ₽ / час</strong>
+          <a class="button" href="#booking" data-vessel="Катамаран" aria-label="Выбрать Катамаран">Выбрать</a>
+        </article>
+        <article>
+          <img src="sup.jpg" alt="SUP-борд" loading="lazy">
+          <h4>SUP-борд</h4>
+          <p>Для активной прогулки по Волге.</p>
+          <strong>500 ₽ / час</strong>
+          <a class="button" href="#booking" data-vessel="SUP-борд" aria-label="Выбрать SUP-борд">Выбрать</a>
+        </article>
+        <article>
+          <img src="kayak.jpg" alt="Каяк" loading="lazy">
+          <h4>Каяк</h4>
+          <p>Для спокойной прогулки по воде.</p>
+          <strong>700 ₽ / час</strong>
+          <a class="button" href="#booking" data-vessel="Каяк" aria-label="Выбрать Каяк">Выбрать</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="routes">
+      <h2>Маршруты прогулок</h2>
+      <h3>Выберите маршрут прогулки</h3>
+      <div class="cards">
+        <figure>
+          <img src="volga.jpg" alt="" loading="lazy">
+          <figcaption><strong>Вдоль набережной</strong>Вид на город с воды</figcaption>
+        </figure>
+        <figure>
+          <img src="lyudnikov-island.jpg" alt="" loading="lazy">
+          <figcaption><strong>До острова Людникова</strong>Мемориал на берегу</figcaption>
+        </figure>
+        <figure>
+          <img src="volga-ges.jpg" alt="" loading="lazy">
+          <figcaption><strong>До Волгоградской ГЭС</strong>Панорама плотины</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="safety">
+      <h2>Правила</h2>
+      <h3>Перед выходом на воду</h3>
+      <details>
+        <summary>Правила на воде</summary>
+        <table>
+          <tr><th>До прогулки</th><td>Пройдите инструктаж, наденьте спасательный жилет. Выход в состоянии опьянения запрещён.</td></tr>
+          <tr><th>На маршруте</th><td>Следуйте указаниям сотрудника проката и оставайтесь в согласованных границах. Возможность выхода зависит от погоды.</td></tr>
+        </table>
+      </details>
+      <details>
+        <summary>Перенос и отмена</summary>
+        <table>
+          <tr><th>Перенос</th><td>До начала прогулки позвоните в прокат. Назовите имя, дату и время заявки. Согласуйте новое время с сотрудником.</td></tr>
+          <tr><th>Отмена</th><td>Сообщите об отмене по телефону <a href="tel:+79061657200">8 906 165-72-00</a> и дождитесь подтверждения.</td></tr>
+          <tr><th>Непогода</th><td>Если выход на воду закрыт, обсудите с сотрудником другую дату или отмену.</td></tr>
+        </table>
+      </details>
+    </section>
+
+    <section id="booking">
+      <h2>Форма бронирования</h2>
+      <p>На GitHub Pages форма открывает почтовую программу. Заявки на сервере не сохраняются.</p><form id="booking-form" action="mailto:ma2epoff@yandex.ru">
+        <label>Инвентарь
+          <select name="vessel" required>
+            <option value="" selected disabled>Выберите инвентарь</option>
+            <option>Катамаран</option>
+            <option>SUP-борд</option>
+            <option>Каяк</option>
+          </select>
+        </label>
+        <label>Дата<input type="date" name="date" required></label>
+        <label>Время<input type="time" name="time" required></label>
+        <label>Имя<input name="name" placeholder="Ваше имя" autocomplete="given-name" maxlength="60" required></label>
+        <label>Телефон<input type="tel" name="phone" placeholder="+7 (___) ___-__-__" autocomplete="tel" maxlength="25" required></label>
+        <label class="check"><input type="checkbox" name="consent" value="yes" required>Согласен на обратную связь по заявке</label>
+        <button class="button" type="submit">Подготовить письмо</button>
+        <p id="status" role="status"></p>
+      </form>
+      <p>Учебная демонстрация. Для отправки нужно подтвердить письмо в почтовой программе.</p>
+    </section>
+
+    <section id="contacts">
+      <h2>Контакты</h2>
+      <p>Центральная набережная, Волгоград</p>
+      <a href="tel:+79061657200">8 906 165-72-00</a>
+      <a href="mailto:ma2epoff@yandex.ru">ma2epoff@yandex.ru</a>
+      <details>
+        <summary>Написать в прокат</summary>
+        <form id="letter" action="mailto:ma2epoff@yandex.ru" method="get">
+          <label>Сообщение<textarea rows="3" name="body" maxlength="500" required></textarea></label>
+          <button class="button">Открыть почтовую программу</button>
+          <p>Проверьте письмо и отправьте его в своей почтовой программе.</p>
+        </form>
+      </details>
+    </section>
+  </main>
+  <footer>© 2026 «Волжский бриз». Все права защищены.</footer>
+</body>
+</html>

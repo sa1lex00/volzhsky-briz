@@ -1,0 +1,190 @@
+@font-face {
+  font-family: Manrope;
+  src: url("Manrope-Variable.ttf") format("truetype");
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+:root {
+  --blue: #1e3a8a;
+  --orange: #f97316;
+  --paper: #fbfbfb;
+  --line: #efefef;
+}
+
+* { box-sizing: border-box; margin: 0; }
+html { scroll-padding-top: 90px; }
+body { background: var(--paper); font: 20px/1.35 Calibri, Manrope, sans-serif; }
+a { color: var(--blue); text-underline-offset: 4px; }
+a:hover { text-decoration-color: var(--orange); }
+button, input, select, textarea { font: inherit; }
+button, summary { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+
+/* Верхнее меню и первый экран */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+nav, .links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(18px, 3vw, 38px);
+  font-size: 18px;
+}
+nav { min-height: 68px; }
+nav a { color: black; text-decoration: none; }
+nav a:hover, nav a:focus-visible { color: var(--blue); text-decoration: underline var(--orange) 2px; }
+#menu { display: none; }
+main { width: min(1192px, 92%); margin: auto; }
+.hero, #about, #contacts, footer { text-align: center; }
+.river {
+  height: clamp(180px, 23vw, 288px);
+  max-width: 1180px;
+  margin: 22px auto 0;
+  background: var(--blue) url("volga.jpg") center / cover;
+}
+.hero img {
+  display: block;
+  margin: -80px auto 10px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid var(--paper);
+}
+h1, h2 { font-size: 41px; text-transform: uppercase; line-height: 1.2; }
+.slogan { font-size: 26px; margin: 6px 0 10px; }
+.button {
+  display: inline-block;
+  padding: 12px 24px;
+  background: var(--blue);
+  color: white;
+  border: 0;
+  text-decoration: none;
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+}
+.button:hover { background: var(--orange); color: black; }
+.hero .button { margin-top: 21px; min-width: 202px; }
+section { margin-top: 60px; }
+h2 {
+  text-align: left;
+  color: var(--blue);
+  border-left: 5px solid var(--orange);
+  padding-left: 12px;
+  margin-bottom: 20px;
+}
+h3 { color: var(--blue); font-size: 23px; margin-bottom: 6px; }
+#about p { max-width: 680px; margin: auto; }
+.links { margin-top: 18px; }
+
+/* Карточки */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 26px;
+  max-width: 1120px;
+  margin: 26px auto 0;
+}
+article { display: flex; flex-direction: column; border: 1px solid var(--line); background: #f7f7f7; }
+.cards img { width: 100%; object-fit: cover; }
+article img { height: 235px; }
+h4 { margin: 14px 16px 4px; text-transform: uppercase; }
+article p { margin: 0 16px 16px; font-size: 18px; }
+article strong { text-align: center; margin-top: auto; }
+article .button { margin: 10px 15px 14px; text-transform: uppercase; }
+#routes .cards { max-width: 922px; }
+figure { position: relative; overflow: hidden; aspect-ratio: 1; }
+figure img { height: 100%; transition: transform .35s; }
+figcaption {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 12px 4px;
+  color: white;
+  background: var(--blue);
+  text-align: center;
+  font-size: 16px;
+  transition: opacity .25s;
+}
+figcaption strong { display: block; font-size: 19px; }
+@media (hover: hover) {
+  figure:hover img { transform: scale(1.1); }
+  figure:hover figcaption { opacity: 0; }
+}
+
+/* Правила, запись и контакты */
+details { margin-top: 14px; }
+#safety details { border: 1px solid var(--blue); }
+summary { color: var(--blue); list-style: none; padding: 15px 20px; }
+summary::-webkit-details-marker { display: none; }
+#safety summary { text-transform: uppercase; font-size: 18px; font-weight: bold; }
+#safety summary::after {
+  content: "";
+  float: right;
+  width: 9px;
+  height: 9px;
+  margin-top: 4px;
+  border: solid var(--blue);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+#safety details[open] summary::after { transform: rotate(225deg); }
+table { border-collapse: collapse; width: 100%; }
+th, td { text-align: left; padding: 14px; border-top: 1px solid var(--line); }
+form {
+  margin: auto;
+  max-width: 680px;
+  border: 1px solid var(--blue);
+  padding: 24px 28px;
+  text-align: left;
+  display: grid;
+  gap: 16px;
+  font-size: 18px;
+}
+label { min-width: 0; font-weight: bold; }
+input:not([type="checkbox"]), select, textarea {
+  display: block;
+  background: var(--paper);
+  color: black;
+  width: 100%;
+  min-width: 0;
+  min-height: 46px;
+  border: 1px solid var(--blue);
+  padding: 8px 12px;
+  font-weight: normal;
+  margin-top: 4px;
+}
+.check { display: flex; align-items: center; gap: 10px; font-weight: normal; }
+.check input { width: 18px; height: 18px; flex-shrink: 0; accent-color: var(--blue); }
+#booking button { color: black; background: var(--orange); }
+#booking button:hover { color: white; background: var(--blue); }
+button:disabled { opacity: .6; cursor: wait; }
+#booking > p, footer { text-align: center; font-size: 16px; margin-top: 12px; }
+#status:empty { display: none; }
+#status { padding: 12px; color: var(--blue); background: var(--line); }
+#status.error { border-left: 4px solid var(--orange); color: black; }
+#contacts > a { display: block; width: fit-content; margin: 4px auto; }
+#contacts summary { text-decoration: underline; font-size: 18px; padding: 6px; }
+footer { padding: 38px 16px; }
+
+@media (max-width: 850px) {
+  #menu { display: block; margin: auto; padding: 14px; color: var(--blue); background: none; border: 0; }
+  nav { display: none; }
+  nav.open { display: flex; flex-direction: column; padding: 12px 0 24px; max-height: 70vh; overflow: auto; justify-content: flex-start; }
+  .cards { grid-template-columns: minmax(0, 356px); justify-content: center; }
+  #routes .cards { grid-template-columns: minmax(0, 290px); }
+  h1, h2 { font-size: clamp(23px, 6vw, 34px); }
+  body, .links { font-size: 17px; }
+  h3, .slogan { font-size: 21px; }
+  section { margin-top: 42px; }
+  th, td { display: block; padding: 8px 12px; }
+  td { border: 0; }
+  form { padding: 16px; font-size: 16px; grid-template-columns: minmax(0,1fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  figure img, figcaption { transition: none; }
+}
